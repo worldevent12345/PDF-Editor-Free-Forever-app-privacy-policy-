@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for PDF Editor – Free Forever Android application. Offline-first PDF editing with optional on-demand AI OCR." />
+  <meta name="robots" content="index, follow" />
+  <title>Privacy Policy – PDF Editor – Free Forever</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --surface: #ffffff;
+      --surface-alt: #f8fafc;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --primary-border: #bfdbfe;
+      --success: #047857;
+      --success-soft: #ecfdf5;
+      --warning: #b45309;
+      --warning-soft: #fffbeb;
+      --warning-border: #fde68a;
+      --shadow: 0 4px 24px rgba(15, 23, 42, 0.06);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --surface-alt: #1e293b;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --border: #273449;
+        --primary: #60a5fa;
+        --primary-soft: rgba(59, 130, 246, 0.14);
+        --primary-border: rgba(96, 165, 250, 0.32);
+        --success: #34d399;
+        --success-soft: rgba(16, 185, 129, 0.14);
+        --warning: #fbbf24;
+        --warning-soft: rgba(245, 158, 11, 0.12);
+        --warning-border: rgba(251, 191, 36, 0.32);
+        --shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, #1d4ed8 0%, #0f172a 100%);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 36px 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    header.hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.75rem, 3.6vw, 2.35rem);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    header.hero p.subtitle {
+      margin: 0 0 20px;
+      font-size: 1.02rem;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 68ch;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 0.88rem;
+    }
+
+    .meta-item strong {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: rgba(255, 255, 255, 0.72);
+      margin-bottom: 2px;
+    }
+
+    .meta-item span {
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .highlight-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .highlight-card strong {
+      display: block;
+      font-size: 0.94rem;
+      color: var(--success);
+      margin-bottom: 4px;
+    }
+
+    .highlight-card p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.48;
+    }
+
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    nav.toc h2 {
+      margin: 0 0 12px;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+
+    nav.toc ol {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 6px 24px;
+      font-size: 0.93rem;
+    }
+
+    main.policy {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 32px 32px;
+      box-shadow: var(--shadow);
+    }
+
+    section {
+      padding: 26px 0;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 20px;
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      padding-bottom: 8px;
+    }
+
+    section h2 {
+      margin: 0 0 12px;
+      font-size: 1.28rem;
+      font-weight: 750;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    section h3 {
+      margin: 18px 0 8px;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    section p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+    }
+
+    section p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+      color: var(--text-muted);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li strong, p strong {
+      color: var(--text);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 0.88em;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      color: var(--text);
+    }
+
+    .callout {
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin: 14px 0;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+
+    .callout.warning {
+      background: var(--warning-soft);
+      border-color: var(--warning-border);
+    }
+
+    .callout.success {
+      background: var(--success-soft);
+      border-color: rgba(16, 185, 129, 0.3);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      text-align: left;
+    }
+
+    th, td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-weight: 700;
+      color: var(--text);
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    td {
+      color: var(--text-muted);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .contact-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-top: 12px;
+    }
+
+    .contact-box p {
+      margin: 4px 0;
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+      padding: 0 12px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 16px 12px 48px;
+      }
+
+      header.hero {
+        padding: 26px 20px;
+      }
+
+      main.policy {
+        padding: 8px 20px 24px;
+      }
+
+      nav.toc {
+        padding: 16px 18px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 11pt;
+      }
+      header.hero {
+        background: #1d4ed8 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        box-shadow: none;
+      }
+      .highlight-card, nav.toc, main.policy {
+        box-shadow: none;
+        border-color: #cbd5e1;
+      }
+      nav.toc {
+        display: none;
+      }
+      a {
+        color: #1d4ed8;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-badge">Google Play Console Compliant</div>
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">
+        This Privacy Policy explains how <strong>PDF Editor – Free Forever</strong> handles your files,
+        device permissions, and data. We believe productivity tools should be transparent, private,
+        and free from hidden tracking.
+      </p>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <strong>Application Name</strong>
+          <span>PDF Editor – Free Forever</span>
+        </div>
+        <div class="meta-item">
+          <strong>Package Name</strong>
+          <span>com.aistudio.pdfeditor.freepdf</span>
+        </div>
+        <div class="meta-item">
+          <strong>Effective Date</strong>
+          <span>December 19, 2026</span>
+        </div>
+        <div class="meta-item">
+          <strong>Developer Contact</strong>
+          <span><a href="mailto:worldevent196@gmail.com" style="color:#ffffff;text-decoration:underline;">worldevent196@gmail.com</a></span>
+        </div>
+      </div>
+    </header>
+
+    <div class="highlights" aria-label="Privacy Summary">
+      <div class="highlight-card">
+        <strong>Offline-First Processing</strong>
+        <p>Viewing, editing, signing, merging, splitting, compressing, and locking PDFs happen locally on your device.</p>
+      </div>
+      <div class="highlight-card">
+        <strong>No Accounts or Logins</strong>
+        <p>No sign-up, name, email, phone number, or user profile is ever required to use the app.</p>
+      </div>
+      <div class="highlight-card">
+        <strong>No Ads or Trackers</strong>
+        <p>We do not include advertising SDKs, analytics trackers, or sell your data to third parties.</p>
+      </div>
+      <div class="highlight-card">
+        <strong>Minimal Permissions</strong>
+        <p>Uses Android Photo Picker and system file pickers—never requests broad storage, camera, or location access.</p>
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="Table of Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#overview">Overview &amp; Scope</a></li>
+        <li><a href="#data-collection">Information We Collect (and Do Not Collect)</a></li>
+        <li><a href="#local-processing">Local &amp; Offline Document Processing</a></li>
+        <li><a href="#ai-ocr">Optional AI OCR Feature (Firebase AI Logic)</a></li>
+        <li><a href="#permissions">Device Permissions &amp; File Access</a></li>
+        <li><a href="#data-safety">Google Play Data Safety Summary</a></li>
+        <li><a href="#sharing">Third-Party Services &amp; Data Sharing</a></li>
+        <li><a href="#security">Data Security &amp; Encryption</a></li>
+        <li><a href="#retention-deletion">Data Retention, Backups &amp; Deletion</a></li>
+        <li><a href="#children">Children's Privacy</a></li>
+        <li><a href="#your-rights">Your Privacy Rights (GDPR, CCPA &amp; Global)</a></li>
+        <li><a href="#changes">Changes to This Privacy Policy</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ol>
+    </nav>
+
+    <main class="policy">
+      <section id="overview">
+        <h2>1. Overview &amp; Scope</h2>
+        <p>
+          This Privacy Policy applies to the <strong>PDF Editor – Free Forever</strong> Android mobile
+          application (package identifier <code>com.aistudio.pdfeditor.freepdf</code>; hereafter referred
+          to as &ldquo;the App&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;).
+        </p>
+        <p>
+          By downloading, installing, or using the App, you agree to the practices described in this
+          Privacy Policy. If you do not agree with this policy, please discontinue use of the App and
+          uninstall it from your device.
+        </p>
+      </section>
+
+      <section id="data-collection">
+        <h2>2. Information We Collect (and Do Not Collect)</h2>
+        <h3>Information We Do NOT Collect</h3>
+        <p>The App does <strong>not</strong> require an account and does <strong>not</strong> collect, store on developer servers, rent, or sell any of the following:</p>
+        <ul>
+          <li>Personal identity details (such as your name, email address, phone number, or home address).</li>
+          <li>Account credentials, passwords, or payment/financial information.</li>
+          <li>Advertising identifiers (AAID / Google Advertising ID) or cross-app tracking profiles.</li>
+          <li>Precise or approximate GPS location data.</li>
+          <li>Contacts, call logs, SMS messages, calendar events, or microphone audio.</li>
+          <li>Behavioral analytics, browsing history, or marketing telemetry.</li>
+        </ul>
+
+        <h3>Data Stored Only on Your Device</h3>
+        <p>To function as a PDF editor, the App stores the following data strictly inside your device&rsquo;s private app storage:</p>
+        <ul>
+          <li><strong>Documents &amp; Thumbnails:</strong> PDFs you import, create, edit, or export, along with generated preview thumbnails and metadata records stored locally via SQLite (Room Database).</li>
+          <li><strong>Saved Signatures:</strong> Signature images you draw or import for placing onto your documents.</li>
+          <li><strong>App Preferences:</strong> Local display settings such as theme mode (Light, Dark, or System) and PDF reading mode (Day, Night, Sepia, or Slate Dark), stored in Android <code>SharedPreferences</code>.</li>
+        </ul>
+        <p>We have no access to this locally stored data.</p>
+      </section>
+
+      <section id="local-processing">
+        <h2>3. Local &amp; Offline Document Processing</h2>
+        <p>
+          Core document operations are executed <strong>100% locally on your device</strong> using the
+          embedded Apache PDFBox Android library and Android&rsquo;s built-in <code>PdfRenderer</code>.
+          No document content is uploaded to our servers for:
+        </p>
+        <ul>
+          <li>Viewing, zooming, and night/sepia reading modes</li>
+          <li>Drawing, highlighting, adding text boxes, shapes, stamps, and signatures</li>
+          <li>Merging, splitting, rotating, reordering, and extracting pages</li>
+          <li>Converting images to PDF and adding text/image watermarks</li>
+          <li>Viewing and editing PDF metadata (title, author, subject, keywords)</li>
+          <li>Password-protecting, setting print/edit/copy permissions, or unlocking PDFs</li>
+          <li>Compressing PDFs (downsampling images and removing unused objects)</li>
+        </ul>
+      </section>
+
+      <section id="ai-ocr">
+        <h2>4. Optional AI OCR Feature (Firebase AI Logic)</h2>
+        <p>
+          The App offers an <strong>optional, user-initiated</strong> Optical Character Recognition (OCR)
+          feature to extract text from scanned PDF pages and save a searchable text layer directly into
+          your PDF file.
+        </p>
+        <div class="callout">
+          <strong>Important Disclosure:</strong> Only when you explicitly tap to run OCR on selected
+          page(s) does the App connect to the internet for document processing. If you do not use the
+          OCR feature, your documents never leave your device.
+        </div>
+        <p>When you run OCR, the following processing occurs:</p>
+        <ul>
+          <li><strong>Data Sent:</strong> Rendered image(s) of the specific PDF page(s) you selected, along with an OCR instruction prompt, are transmitted over an encrypted HTTPS (TLS) connection to <strong>Google Firebase AI Logic (Gemini API)</strong> solely to recognize text and text-line coordinates.</li>
+          <li><strong>Output Handling:</strong> The extracted text and normalized coordinates are returned directly to your device, where Apache PDFBox embeds them as an invisible searchable layer in your local PDF file.</li>
+          <li><strong>Abuse Prevention (Firebase App Check):</strong> To protect the OCR service from automated abuse and unauthorized traffic, the App uses <strong>Firebase App Check</strong> (powered by Google reCAPTCHA Enterprise in release builds). App Check may collect limited device/app integrity signals and standard request metadata (such as IP address) strictly for security verification.</li>
+          <li><strong>No Developer Retention:</strong> We do not operate a backend server that stores, logs, reviews, or sells your scanned page images or extracted text.</li>
+          <li><strong>Google Processing Standards:</strong> Requests routed to Firebase AI Logic and App Check are handled by Google under its security and privacy policies. See the <a href="#sharing">Third-Party Services</a> section below for links.</li>
+        </ul>
+      </section>
+
+      <section id="permissions">
+        <h2>5. Device Permissions &amp; File Access</h2>
+        <p>We follow the principle of <strong>least privilege</strong> and request only what is strictly necessary:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission / Mechanism</th>
+                <th>Purpose</th>
+                <th>Data Access</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>android.permission.INTERNET</code></td>
+                <td>Used exclusively when you explicitly invoke the optional AI OCR feature and for Firebase App Check integrity verification.</td>
+                <td>Install-time normal permission; not used for ads, analytics, or background uploads.</td>
+              </tr>
+              <tr>
+                <td>Android Photo Picker (<code>PickVisualMedia</code>)</td>
+                <td>Lets you select specific images to convert to PDF, use as a watermark, or import as a signature.</td>
+                <td>Zero-permission system picker. Only the exact image(s) you choose are shared with the App.</td>
+              </tr>
+              <tr>
+                <td>Storage Access Framework (SAF) &amp; System Intents</td>
+                <td>Lets you open, import, export, or receive PDF/image files via <code>OPEN_DOCUMENT</code>, <code>GET_CONTENT</code>, <code>VIEW</code>, and <code>SEND</code>.</td>
+                <td>No broad storage permission is requested (no <code>READ_EXTERNAL_STORAGE</code>, <code>READ_MEDIA_IMAGES</code>, or <code>READ_MEDIA_VIDEO</code>).</td>
+              </tr>
+              <tr>
+                <td>Android <code>FileProvider</code></td>
+                <td>Securely shares an exported PDF with another app only when you tap <em>Share</em>.</td>
+                <td>Temporary read-only URI permission granted solely to the app you select.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          The App does <strong>not</strong> request camera, microphone, contacts, SMS, call log,
+          notification, Bluetooth, or location permissions.
+        </p>
+      </section>
+
+      <section id="data-safety">
+        <h2>6. Google Play Data Safety Summary</h2>
+        <p>
+          The following summary aligns with the disclosures provided in the Google Play Store Data Safety
+          section:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Data Category</th>
+                <th>Collected / Shared?</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Personal Info &amp; Contacts</strong></td>
+                <td>No</td>
+                <td>No account creation, name, email, phone number, or contact access.</td>
+              </tr>
+              <tr>
+                <td><strong>Location &amp; Audio</strong></td>
+                <td>No</td>
+                <td>No location or microphone permissions or data collection.</td>
+              </tr>
+              <tr>
+                <td><strong>Photos / Files (User Documents)</strong></td>
+                <td>Optional, ephemeral processing only (AI OCR)</td>
+                <td>All editing is local. Selected page images are sent over HTTPS to Google Firebase AI Logic solely when the user explicitly initiates OCR. Not stored on developer servers and not sold or used for advertising.</td>
+              </tr>
+              <tr>
+                <td><strong>App Integrity &amp; Security Diagnostics</strong></td>
+                <td>Service-level only (Firebase App Check)</td>
+                <td>Processed by Google Firebase App Check / reCAPTCHA Enterprise to prevent API abuse when invoking OCR.</td>
+              </tr>
+              <tr>
+                <td><strong>Advertising &amp; Analytics IDs</strong></td>
+                <td>No</td>
+                <td>No ad networks, analytics SDKs, or cross-app trackers.</td>
+              </tr>
+              <tr>
+                <td><strong>Encryption in Transit</strong></td>
+                <td>Yes</td>
+                <td>All network requests for optional OCR and App Check are encrypted via HTTPS/TLS.</td>
+              </tr>
+              <tr>
+                <td><strong>User-Controlled Deletion</strong></td>
+                <td>Yes</td>
+                <td>Users can delete individual files/signatures in-app or erase all local app data via Android Settings or by uninstalling the App.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="sharing">
+        <h2>7. Third-Party Services &amp; Data Sharing</h2>
+        <p>
+          We do <strong>not</strong> sell, trade, or rent your personal information or documents to any
+          third party. The App integrates only the following third-party libraries and services:
+        </p>
+        <ul>
+          <li>
+            <strong>Google Firebase AI Logic (Gemini API)</strong> – Used strictly on demand for the optional
+            OCR feature.
+            <br />
+            Privacy &amp; terms:
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+            &bull;
+            <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a>
+          </li>
+          <li>
+            <strong>Google Firebase App Check (reCAPTCHA Enterprise)</strong> – Used in release builds to
+            verify legitimate app traffic and prevent abuse of the OCR endpoint.
+            <br />
+            Privacy &amp; terms:
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+            &bull;
+            <a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">Google Terms of Service</a>
+          </li>
+          <li>
+            <strong>Apache PDFBox Android (Local Open-Source Library)</strong> – Runs entirely on your device
+            for PDF creation, editing, merging, splitting, compression, metadata editing, and encryption.
+            It does not transmit any data over the network.
+          </li>
+          <li>
+            <strong>Apps You Choose to Share With</strong> – When you explicitly tap Share or Export,
+            Android opens your chosen external app (such as Email, Messaging, or Cloud Drive). Any data
+            you send to that app is governed by that app&rsquo;s own privacy policy.
+          </li>
+        </ul>
+      </section>
+
+      <section id="security">
+        <h2>8. Data Security &amp; Encryption</h2>
+        <ul>
+          <li><strong>Device Sandbox:</strong> Local PDF files, thumbnails, database records, and saved signatures are stored inside Android&rsquo;s private app sandbox, protected by the operating system.</li>
+          <li><strong>Encryption in Transit:</strong> Any page image transmitted during an optional OCR request or security check is encrypted using HTTPS/TLS.</li>
+          <li><strong>Document Password Protection:</strong> When you encrypt a PDF with a password, the App applies standard PDF encryption via Apache PDFBox.</li>
+        </ul>
+        <div class="callout warning">
+          <strong>Password Recovery Notice:</strong> Because the App operates without user accounts or
+          developer master keys, we <strong>cannot</strong> recover, reset, or bypass forgotten PDF
+          passwords. Please store your passwords securely and keep independent backups of important
+          documents.
+        </div>
+        <p>
+          While we follow strong security practices, no method of electronic storage or internet
+          transmission is 100% infallible. You are responsible for maintaining the physical and software
+          security of your device.
+        </p>
+      </section>
+
+      <section id="retention-deletion">
+        <h2>9. Data Retention, Backups &amp; Deletion</h2>
+        <p>
+          Because we do not maintain user accounts or developer-hosted document servers, <strong>you have
+          complete control over data retention and deletion</strong> on your device:
+        </p>
+        <ul>
+          <li><strong>Delete Specific Items:</strong> Use the delete button inside the App to permanently remove saved PDFs or signatures from local app storage.</li>
+          <li><strong>Erase All App Data:</strong> Go to your device&rsquo;s <em>Settings &rarr; Apps &rarr; PDF Editor – Free Forever &rarr; Storage &rarr; Clear Storage / Clear Data</em>.</li>
+          <li><strong>Uninstall the App:</strong> Uninstalling the App removes its private database, cached files, saved preferences, and stored copies of documents and signatures from your device. (Copies you explicitly exported or saved to external folders remain where you saved them until you delete them.)</li>
+        </ul>
+        <p>
+          <strong>Android Auto Backup:</strong> The App enables Android&rsquo;s standard backup flag
+          (<code>android:allowBackup="true"</code>). Depending on your personal device settings, Android OS
+          may back up app data to your own Google Drive backup storage, which is controlled solely by you
+          and is never accessible to us. You can manage or disable device backup at any time in your
+          Android system settings.
+        </p>
+        <p>
+          <strong>Data Deletion Requests:</strong> Because we do not collect accounts or retain user files
+          on our servers, there is no remote account profile to delete. If you have any questions about
+          data deletion or privacy rights, please contact us at
+          <a href="mailto:worldevent196@gmail.com">worldevent196@gmail.com</a>.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2>10. Children&rsquo;s Privacy</h2>
+        <p>
+          PDF Editor – Free Forever is a general-purpose productivity utility and is not specifically
+          directed toward children under the age of 13 (or the minimum age required in your country, such
+          as 16 in certain EEA jurisdictions). We do not knowingly collect personal information from
+          children.
+        </p>
+        <p>
+          If you are a parent or guardian and believe that a child has provided personal information
+          through the App or via email contact, please contact us at
+          <a href="mailto:worldevent196@gmail.com">worldevent196@gmail.com</a> so we can promptly review
+          and take appropriate action.
+        </p>
+      </section>
+
+      <section id="your-rights">
+        <h2>11. Your Privacy Rights (GDPR, CCPA &amp; Global)</h2>
+        <p>
+          Depending on your location (including the European Economic Area, United Kingdom, California,
+          and other jurisdictions with data protection laws), you may have rights to access, correct,
+          delete, restrict, or port your personal data, and to opt out of the sale or sharing of personal
+          information.
+        </p>
+        <div class="callout success">
+          <strong>Your Data Stays Yours:</strong> We do <strong>not</strong> sell personal information,
+          do <strong>not</strong> share personal information for cross-context behavioral advertising,
+          and do <strong>not</strong> discriminate against users for exercising their privacy rights.
+          Because documents and preferences reside on your device, you can directly view, export, or
+          delete them at any time.
+        </div>
+        <p>
+          For any privacy request or inquiry involving Google Firebase AI Logic or App Check processing,
+          you may also review your controls via
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a>
+          or contact us directly using the email address below.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>12. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect new features, legal requirements,
+          or Google Play policy updates. When we make changes, we will post the revised policy on this
+          page and update the <strong>Effective Date</strong> at the top. Continued use of the App after
+          an updated policy is posted indicates your acceptance of the revised policy.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>13. Contact Us</h2>
+        <p>
+          If you have any questions, concerns, or requests regarding this Privacy Policy or our privacy
+          practices, please contact the developer:
+        </p>
+        <div class="contact-box">
+          <p><strong>App:</strong> PDF Editor – Free Forever</p>
+          <p><strong>Package Name:</strong> <code>com.aistudio.pdfeditor.freepdf</code></p>
+          <p><strong>Email:</strong> <a href="mailto:worldevent196@gmail.com">worldevent196@gmail.com</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 PDF Editor – Free Forever. All rights reserved.</p>
+      <p>Effective Date: December 19, 2026 &bull; This page contains no cookies, ads, or tracking scripts.</p>
+    </footer>
+  </div>
+</body>
+</html>
